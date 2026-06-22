@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+src-tauri/target/
+src-tauri/gen/
+
+# macOS
+.DS_Store
+
+# Logs / env
+*.log
+.env
+.env.*
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+
+# Internal handoff / planning (not for public repo)
+HANDOFF.md
+SNAP_DESKTOP_IMPROVEMENT_PLAN.md
+
+# NIOSH residuals from the wholesale-fork heritage — preserved locally
+# (memory policy: don't clean up) but excluded from the public repo:
+# unused, not bundled, not referenced by lib.rs.
+src-tauri/src/niosh.rs
+src-tauri/resources/niosh.sqlite
